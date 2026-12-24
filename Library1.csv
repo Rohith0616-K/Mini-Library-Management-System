@@ -1,0 +1,16 @@
+Book_ID,Book_Name,status
+101,Python Programming,available
+102,Automate the Boring Stuff,unavailable
+103,Clean Code,available
+104,Introduction to Algorithms,unavailable
+105,Data Structures in Python,available
+106,Artificial Intelligence,unavailable
+107,Hands-On Machine Learning,available
+108,Deep Learning,unavailable
+109,Python for Data Analysis,available
+110,The Pragmatic Programmer,unavailable
+111,Computer Networks,available
+112,Operating System Concepts,available
+113,Database System Concepts,available
+114,Computer Organization,available
+115,Head First Java,available
